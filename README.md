@@ -4,6 +4,8 @@
 
 <h3 align="center">Привет, я Sonnet360</h3>
 
+<p align="center"><a href="https://github.com/Sonnet360/dsh-market-ru/releases/latest"><img alt="dsh-market-ru" src="https://img.shields.io/badge/dsh--market--ru-v4.0.0-D97757?style=flat-square&labelColor=3D3929"></a> <a href="https://sonnet360.github.io/market-ru/"><img alt="сайт" src="https://img.shields.io/badge/сайт-плагина-6A9B7B?style=flat-square&labelColor=3D3929"></a></p>
+
 <p align="center">
   Собираю AI-инструменты, которые говорят по-русски: плагины для <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a>,<br>
   русификаторы редакторов и мелочи, которых не хватало в ежедневной работе.
@@ -28,9 +30,9 @@
 
 ### [dsh-market-ru](https://github.com/Sonnet360/dsh-market-ru)
 
-Русская локализация Plugin Market: перевод карточек, поиск по-русски с синонимами, фильтры, история версий и статический анализ безопасности.
+Русская локализация Plugin Market: перевод карточек, поиск по-русски с синонимами, словарь, избранное, история версий и статический анализ безопасности.
 
-<sub>`github:Sonnet360/dsh-market-ru`</sub>
+<sub>`github:Sonnet360/dsh-market-ru`</sub> · [сайт плагина](https://sonnet360.github.io/market-ru/)
 
 </td>
 <td width="50%" valign="top">
